@@ -1,0 +1,90 @@
+.class public abstract Lcom/jawabcepat/app/AppDatabase;
+.super Landroidx/room/RoomDatabase;
+.source "Db.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/jawabcepat/app/AppDatabase$Companion;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0008\'\u0018\u0000 \u00052\u00020\u0001:\u0001\u0005B\u0005\u00a2\u0006\u0002\u0010\u0002J\u0008\u0010\u0003\u001a\u00020\u0004H&\u00a8\u0006\u0006"
+    }
+    d2 = {
+        "Lcom/jawabcepat/app/AppDatabase;",
+        "Landroidx/room/RoomDatabase;",
+        "()V",
+        "answerDao",
+        "Lcom/jawabcepat/app/AnswerDao;",
+        "Companion",
+        "app_debug"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+.field public static final Companion:Lcom/jawabcepat/app/AppDatabase$Companion;
+
+.field private static volatile inst:Lcom/jawabcepat/app/AppDatabase;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lcom/jawabcepat/app/AppDatabase$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/jawabcepat/app/AppDatabase$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Lcom/jawabcepat/app/AppDatabase;->Companion:Lcom/jawabcepat/app/AppDatabase$Companion;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 37
+    invoke-direct {p0}, Landroidx/room/RoomDatabase;-><init>()V
+
+    return-void
+.end method
+
+.method public static final synthetic access$getInst$cp()Lcom/jawabcepat/app/AppDatabase;
+    .locals 1
+
+    .line 36
+    sget-object v0, Lcom/jawabcepat/app/AppDatabase;->inst:Lcom/jawabcepat/app/AppDatabase;
+
+    return-object v0
+.end method
+
+.method public static final synthetic access$setInst$cp(Lcom/jawabcepat/app/AppDatabase;)V
+    .locals 0
+    .param p0, "<set-?>"    # Lcom/jawabcepat/app/AppDatabase;
+
+    .line 36
+    sput-object p0, Lcom/jawabcepat/app/AppDatabase;->inst:Lcom/jawabcepat/app/AppDatabase;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract answerDao()Lcom/jawabcepat/app/AnswerDao;
+.end method
